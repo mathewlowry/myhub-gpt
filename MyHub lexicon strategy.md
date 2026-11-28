@@ -23,14 +23,14 @@ _(Note: This is version 1 of this post, published to get the input of people who
 
 Apart from supporting a relaunched Hub, I want the basic "reading/thinking/writing/publishing stack" I'm developing (see [[MyHub on the ATmosphere]]) to support many more sorts of site, This helps drives a few general principles:
 
-- **Reproduce:** my focus is on replicating today's MyHub, combined with the experiments.myhub.ai wiki, but I want to be...
+- **Reproduce:** my focus is on replicating what I have today on [my Hub](https://myhub.ai/@mathewlowry/), but integrated with my wiki (experiments.myhub.ai), but I also want to be...
 - **Flexible:** create a general foundation which can be adapted by anyone to build any personal or community site, not just Hubs; 
 - **Minimise:** I prefer to use existing lexicons where possible. If I must adapt them, I prefer to add a sidecar before extending or forking the lexicons myself.
 - **Credible exit:** the lexicon should focus on the **data** required for credible exit, with  features required to display that data left to the **presentation app** (in my case, the myhub.ai platform). That way users can launch a hub on myhub.ai, but then leave to build their own without losing any data.
 
 ## Two Lexicons and a Sidecar
 
-I **currently don't believe I need a MyHub lexicon: I can use standard.site and Semble, with one general sidecar for the features needed for Hubs. That way Hubs sit alongside other forms of collective intelligence (blogs, semble collections, etc.) and interoperate with them.** 
+**I currently don't believe I need a MyHub lexicon: I can use standard.site and Semble, with one general sidecar for the features needed for Hubs. That way Hubs sit alongside other forms of collective intelligence (blogs, semble collections, etc.) and interoperate with them.** 
 
 As the content breakdown shows, this means that most if not all Hub content can be consumed by other apps - the content I curate to my Hub, for example, can also appear in Semble, where people I may never meet can add it to their library, while others can subscribe to and read the longform content in their standard.site apps of choice.
 
@@ -51,9 +51,9 @@ This sort of interoperability is critical to collective intelligence, allowing d
 A few notes:
 
 * Hub item/Wiki page: Hub items are published on [my Hub ](https://myhub.ai/@mathewlowry/)(which is collapsing), while you're looking at a wiki page currently published on my wiki subdomain using a local-first approach (Obsidian + GitHub via [Massive.wiki](https://github.com/Massive-Wiki/massive-wiki-publishing-kit)). The [[MyHub on the ATmosphere]] project will combine the Hub and the wiki into one site, and allow for both local-first and platform-based publishing. All I'll need to do to "promote" one of my wiki pages to my Hub is add a Type (below)  
-* Hosted/Curated: Hub items are either hosted in full on the Hub, or they're curating content published somewhere else. Both add value through their Body text and tags 
+* Hosted/Curated: Hub items are either hosted in full on the Hub, or they're curating content published somewhere else, in which case they add value through their Body text. All use the same set of tags 
 * Type: all Hub items are either Things I Like (ie, social bookmarks), Think (blog posts) or Do (professional references). Other types of site may not have types at all, or different ones   
-* Overview: combines a Body and a tag bundle search result, and so help  you summarise and synthesise a self-updating Collection of Hub Items. As Hub items are tag-based they can appear in multiple Overviews, automatically  [More](https://myhub.ai/items/faq-whats-a-zettelkasten-overview)
+* Overview: combines a Body and a tag bundle search result, and so help  you summarise and synthesise a self-updating Collection of Hub Items. As Hub items are tag-based they can appear in multiple Overviews, automatically  ([more](https://myhub.ai/items/faq-whats-a-zettelkasten-overview)) 
 * Type, Overviews, tags and other taxonomies combine to provide a Hub with a natural language navigation phrase - see [How does my hub's search and browse work](https://myhub.ai/items/19-faq-how-does-my-hubs-search-and-browse-work).
 * Permanent version: currently used in my experimental wiki (check it out in the footer) but could also be useful for any longform content on the Hub (Overviews, Hosted items)
 * "old address" is just to manage the migration of the existing Hubs to their new environment
@@ -76,11 +76,14 @@ I currently see the following Fields:
 - `source`: hosted or curated
 - `selection`: an Overview's tag bundle (tags combined with OR)
 - `title`: only when there is no `subject` (a body-less Overview)
-- `body`: curated items only: the full Hub item body, in Markdown (the Semble NOTE gets a plain-text copy).
-- `images`: curated items only, if the body has images: uploaded to the PDS as blobs, with the sidecar pointing at them. Plain text in Semble drops them.
-- Not in the sidecar: drafts (stay in the vault), visibility (everything published is public until Spaces), anything about display.
+- `body`: in Markdown (the Semble NOTE gets a plain-text copy). This is for curated items only, as hosted items, Wiki pages and Overviews have a standard.site `content` field (for which we'll use Markdown) and a plain-text copy
+- `images`: for any item with inline images, uploaded to the PDS, this lists them. Note:
+	- this allows us to use simple Markdown format for the standard.site `content` field, which is used for the body in hosted items, wiki pages and Overviews, making credible exit a little easier
+	- main images need nothing from the sidecar: standard.site has a coverImage field, while curated cards have Semble's imageUrl. Both are chosen by the user via the Obsidian [[Hub Manager]] plugin.
 
-## Next questions, net steps
+Note that the launch version is pre-Spaces (Reproduce principle), so drafts stay in the vault.
+
+## Next questions, next steps
 
 Should I call it "the myhub sidecar"? Do sidecars even get names?
 
@@ -88,7 +91,7 @@ While I assume Semble.so will display cards created by other apps, I'd love to i
 
 * could I write the sidecar tags into the Semble card somehow, making them visible to Semble users (currently Semble tags are part of the Semble note)?
 * can Hub items which appear in Overviews trigger the appearance of their Semble cards in a Semble Collection?
-* Visible through their API and MCP server?
+* and what about Semble's API and MCP server?
 
 Do permanent versions (ie, not the latest version of a versioned longform piece - see footer) need to be hidden from standard.site users? 
 
@@ -98,10 +101,10 @@ That's a problem, as a published item still has a role to play in my private vau
 
 While the above approach builds on two well-established lexicons, there are also other ideas circulating which I haven't integrated yet, such as:
 
-- Tynan Purdy's proposed ratings lexicon could be better than my approach to Quality, but I just haven't had the time to investigate
-- Chris Shank's collections proposal for rule-based collections may offer a better approach for Overviews.
+- Tynan Purdy's [proposed ratings lexicon](https://tynanistyping.offprint.app/a/3mvtpya6zku23-rating-all-the-things) could be better than my approach to Quality, but I just haven't had the time to investigate
+- Chris Shank's proposal for [rule-based collections](https://blog.chrisshank.me/3myvawharjk2g) may offer a better approach for Overviews.
 
-So this is unlikely to be the last version of this page. Once these questions are answered, however, I can move onto the next step: forking the [Obsidian-Standard-site plugin](https://github.com/SootyOwl/obsidian-standard-site) to get the content of my vault onto my PDS.. After that, the hard place (displaying it).
+So this is clearly unlikely to be the last version of this page. Once these questions are answered, however, I can build this into my vault, and then move onto the next step: forking the [Obsidian-Standard-site plugin](https://github.com/SootyOwl/obsidian-standard-site) to get the content of my vault onto my PDS.. After that, the hard place (displaying it).
 
 ---
 ## Revision Notes
