@@ -86,16 +86,15 @@ I'm starting with this, as most of the pieces are already in place:
 * Obsidian and others like it already provide excellent thinking tools based on locally-stored files, and are easily extensible 
 * there's already multiple options for pushing local files to a PDS (from [Groundmist](https://myhub.ai/@mathewlowry/?types=like&types=do&types=think&timeframe=anytime&quality=all&tags=groundmist)  to the [Obsidian-Standard-site plugin](https://github.com/SootyOwl/obsidian-standard-site)), from where they can be published by any CMS.
 
-Right now I'm developing:
+I've already developed:
 
-* My [[ReadingQ Manager]] Obsidian plugin, which integrates content I've Queued into both all relevant ToDos *and*... 
-* ... the Karpathy LLM wiki I'm building in the heart of my library: [[Building a Karpathy LLMwiki inside my content pipeline]],
+* My [[ReadingQ Manager]] Obsidian plugin, which takes the content I've Queued (by simply sharing with Obsidian) and integrates it into my Reading Queue and all relevant project- and thematic ToDo lists *as well as*... 
+* ... the Karpathy LLM wiki I'm building in the heart of my library ([[Building a Karpathy LLMwiki inside my content pipeline]]), and visualising ([[Visualising my Karpathy wiki]])
 * while the [[Hub Manager]] takes care of the rest of the pipeline.
 
-Next:
+Right now I'm working out how my Hub can appear on the Atmosphere, which essentially revolves around defining the [[MyHub lexicon strategy]].
 
-* forking the [Obsidian-Standard-site plugin](https://github.com/SootyOwl/obsidian-standard-site) to get content onto PDSs
-* developing the necessary lexicons: for some content we can use [standard.site](https://standard.site/) (an Atmosphere lexicon for longform content), but I'll probably need to build on an existing lexicon for bookmarks to create something specific to myhub.
+Next: forking the [Obsidian-Standard-site plugin](https://github.com/SootyOwl/obsidian-standard-site) to get content onto PDSs.
 
 Once all that's done I will have the content on my PDS, but noone will see it unless I have a website to display it, which brings me to...
 
