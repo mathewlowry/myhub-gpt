@@ -30,11 +30,11 @@ Apart from supporting a relaunched Hub, I want the basic "reading/thinking/writi
 
 ## Two Lexicons and a Sidecar
 
-**I currently don't believe I need a MyHub lexicon: I can use standard.site and Semble, with one general sidecar for the features needed for Hubs. That way Hubs sit alongside other forms of collective intelligence (blogs, semble collections, etc.) and interoperate with them.** 
+**I currently don't believe I need a MyHub lexicon: I can use [standard.site](https://standard.site/) and [Semble](https://semble.so/), with one general sidecar for the features needed for Hubs. That way Hubs sit alongside other forms of collective intelligence (blogs, semble collections, etc.) and interoperate with them.** 
 
 As the content breakdown shows, this means that most if not all Hub content can be consumed by other apps - the content I curate to my Hub, for example, can also appear in Semble, where people I may never meet can add it to their library, while others can subscribe to and read the longform content in their standard.site apps of choice.
 
-This sort of interoperability is critical to collective intelligence, allowing different people to consume and organise the same underlying data using different tools, in the process building their network of people interested in the same topics. This also allows for enormous and dynamic creativity in the tools themselves, as each can work with all the data from the day they launch.
+This sort of interoperability is critical to collective intelligence, allowing different people to consume and organise the same underlying data using different tools, in the process building networks of people interested in the same topics, and allowing those networks to exchange data *across* those different tools. This also allows for enormous and dynamic creativity in the design and development of the tools themselves, as each can work with all the data from the day they launch.
 
 ### Content breakdown
 
@@ -87,24 +87,22 @@ Note that the launch version is pre-Spaces (Reproduce principle), so drafts stay
 
 Should I call it "the myhub sidecar"? Do sidecars even get names?
 
-While I assume Semble.so will display cards created by other apps, I'd love to integrate better - eg,
+While I assume Semble.so will display cards created by other apps, I'd love to deepend the integration - for example:
 
 * could I write the sidecar tags into the Semble card somehow, making them visible to Semble users (currently Semble tags are part of the Semble note)?
-* can Hub items which appear in Overviews trigger the appearance of their Semble cards in a Semble Collection?
+* could I align Hub Overviews with Semble Collections by automatically placing an item in a Semble Collection the moment it is referenced by a Hub Overview?
 * and what about Semble's API and MCP server?
 
 Do permanent versions (ie, not the latest version of a versioned longform piece - see footer) need to be hidden from standard.site users? 
 
-And while I love the idea that content created using in my vault can then be published on a Hub in a form that other apps can use, it does mean that I could edit my cards in Semble.so, thus changing the content of my Hub *without* those changes getting back into my personal vault. 
+And while I love the idea that the content created in my private vault is published onto a Hub in a form other apps like Semble can use, it does mean that I could edit it Semble.so. That would change the content of my Hub *without* those changes getting back into my personal vault. I'll need something to mitigate this, as a published item still has an important role in my vault: I can create a new version as my thinking changes, for example, while the text remains an integral part of my [[Building a Karpathy LLMwiki inside my content pipeline|Karpathy wiki]] and is extremely useful to the personal AI agent in there. 
 
-That's a problem, as a published item still has a role to play in my private vault library: I can create a new version as my thinking changes, and it is still useful to the rest of my reading/thinking/writing processes, to say nothing of my AI agent that lives in there. I'll probably need something to mitigate this.
-
-While the above approach builds on two well-established lexicons, there are also other ideas circulating which I haven't integrated yet, such as:
+Finally, while the above approach builds on two well-established lexicons, there are also other ideas circulating which I haven't integrated yet, such as:
 
 - Tynan Purdy's [proposed ratings lexicon](https://tynanistyping.offprint.app/a/3mvtpya6zku23-rating-all-the-things) could be better than my approach to Quality, but I just haven't had the time to investigate
 - Chris Shank's proposal for [rule-based collections](https://blog.chrisshank.me/3myvawharjk2g) may offer a better approach for Overviews.
 
-So this is clearly unlikely to be the last version of this page. Once these questions are answered, however, I can build this into my vault, and then move onto the next step: forking the [Obsidian-Standard-site plugin](https://github.com/SootyOwl/obsidian-standard-site) to get the content of my vault onto my PDS.. After that, the hard place (displaying it).
+So this is clearly unlikely to be the last version of this page. Once these questions are answered, however, I can build this into my vault, and then move onto the next step: forking the [Obsidian-Standard-site plugin](https://github.com/SootyOwl/obsidian-standard-site) to get the content of my vault onto my PDS. After that comes the hard place (displaying it).
 
 ---
 ## Revision Notes
