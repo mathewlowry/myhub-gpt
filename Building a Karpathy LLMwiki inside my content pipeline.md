@@ -9,7 +9,7 @@ hub_tags:
 description: Early days (v1)
 slug: building-a-karpathy-llmwiki-inside-my-content-pipeline
 coverImage: hub/site/karpathywiki-v1-graphview.png
-version: 2
+version: 3
 ---
 
 # Building a Karpathy LLMwiki inside my content pipeline
@@ -20,7 +20,7 @@ As set out in [[MyHub on the ATmosphere]], I started developing the "local-first
 
 But somewhere in that process I came across the Karpathy LLM wiki model, so I upgraded ReadingQ Manager so that my library becomes a folder of content which Loki, my persistent personal agent, can help me work with directly.
 
-*(Note: This is version 2 of this post. Version control in the footer.)*
+*(Note: This is version 3 of this post. Version control in the footer.)*
 ## Clipping for Karpathy
 
 Hub Manager was already well underway when I read  [LLM Wiki by Andrej Karpathy](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f). I'll be brief, as there's no shortage of articles summarising Karpathy's idea:
@@ -35,7 +35,7 @@ The tasks link remain, but link to both the file and the original URL, as when I
 
 ## The LLM Wiki forming in my library
 
-![[Pasted image 20261004202140.png]]
+![[pipeline-karpathy -2.png]]
 
 *Ask Loki to "ingest" and the content clipped by [[ReadingQ Manager]] is read, analysed and integrated into a set of "Level 2" syntheses which support Loki's answers to any questions I have relevant to my reading, notemaking and writing (image adapted from [[MyHub on the ATmosphere]])*.
 
@@ -108,9 +108,9 @@ The results can be seen by comparing the original level 2 [[bluesky custom feeds
 
 This is one of this wiki's pages managed with the **permanent versions pattern** described in  [Two wiki authors and a blogger walk into a bar…](https://mathewlowry.medium.com/two-wiki-authors-and-a-blogger-walk-into-a-bar-7106c8376c6e)  
 
-- changes in this version (2026-11-14): 
-	- "Refining the Karpathy content strategy" added
+- changes in this version (2026-12-06): 
+	- tweaked the first image
 - version control
-    - this is version: 2
+    - this is version: 3
     - this is the current version: [[Building a Karpathy LLMwiki inside my content pipeline]]
-    - here is the previous version: [[Building a Karpathy LLMwiki inside my content pipeline 1]]
+    - here is the previous version: [[Building a Karpathy LLMwiki inside my content pipeline 2]]

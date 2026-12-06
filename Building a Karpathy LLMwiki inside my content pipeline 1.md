@@ -35,7 +35,7 @@ The tasks link remain, but link to both the file and the original URL, as when I
 
 ## The LLM Wiki forming in my library
 
-![[Pasted image 20261004202140.png]]
+![[pipeline-karpathy -1.png.png]]
 
 *Ask Loki to "ingest" and the content clipped by [[ReadingQ Manager]] is read, analysed and integrated into a set of "Level 2" syntheses which support Loki's answers to any questions I have relevant to my reading, notemaking and writing (image adapted from [[MyHub on the ATmosphere]])*.
 
