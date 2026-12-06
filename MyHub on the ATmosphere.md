@@ -1,6 +1,6 @@
 # MyHub.ai on the ATmosphere
 
-*(This is version 5 of this post, published on my experimental wiki using the [permanent versions pattern](https://mathewlowry.medium.com/two-wiki-authors-and-a-blogger-walk-into-a-bar-7106c8376c6e). Version control in the footer.)*
+*(This is version 6 of this post, published on my experimental wiki using the [permanent versions pattern](https://mathewlowry.medium.com/two-wiki-authors-and-a-blogger-walk-into-a-bar-7106c8376c6e). Version control in the footer.)*
 
 The ATmosphere is the right ecosystem to bet on for developing decentralised collective intelligence, but it requires more than just exchanging 300-character status updates *(more: [[Bluesky Adoption Challenge]])*. How would moving MyHub.ai onto the ATmosphere help? 
 
@@ -89,12 +89,14 @@ I'm starting with this, as most of the pieces are already in place:
 I've already developed:
 
 * My [[ReadingQ Manager]] Obsidian plugin, which takes the content I've Queued (by simply sharing with Obsidian) and integrates it into my Reading Queue and all relevant project- and thematic ToDo lists *as well as*... 
-* ... the Karpathy LLM wiki I'm building in the heart of my library ([[Building a Karpathy LLMwiki inside my content pipeline]]), and visualising ([[Visualising my Karpathy wiki]])
-* while the [[Hub Manager]] takes care of the rest of the pipeline.
+* ... the Karpathy LLM wiki I'm building in the heart of my library ([[Building a Karpathy LLMwiki inside my content pipeline]]) and visualising ([[Visualising my Karpathy wiki]])
+* while the [[Hub Manager]] Obsidian plugin takes care of the rest of the pipeline, and now integrates SootyOwl's [Obsidian-Standard-site plugin](https://github.com/SootyOwl/obsidian-standard-site) to get that content onto PDSs (although right now it's limited to content published with the standard.site lexicon).
 
-Right now I'm working out how my Hub can appear on the Atmosphere, which essentially revolves around defining the [[MyHub lexicon strategy]].
+I'm currently finalising the [[MyHub lexicon strategy]], which will lead to another Hub Manager upgrade so that the other content types a Hub need can make it onto my PDS.  
 
-Next: forking the [Obsidian-Standard-site plugin](https://github.com/SootyOwl/obsidian-standard-site) to get content onto PDSs.
+All of this, of course, is vibe-coded: see [[On vibe coding MyHub onto the Atmosphere]] before you criticise, please.
+
+Once all that's done I will have the content on my PDS, but noone will see it unless I have a website to display it, which brings me to...
 
 Once all that's done I will have the content on my PDS, but noone will see it unless I have a website to display it, which brings me to...
 
@@ -142,9 +144,9 @@ Finally, the marketplace will be open - designers and developers will be free to
 This is one of this wiki's pages managed with the **permanent versions pattern** described in  [Two wiki authors and a blogger walk into a bar…](https://mathewlowry.medium.com/two-wiki-authors-and-a-blogger-walk-into-a-bar-7106c8376c6e)  
 
 - changes in this version (2026-10-04): 
-	- developed local-first path, added links
-	- shortened intro
+	-  updated image 3 
+	- updated progress to date under "Local-first path first"
 - version control
-    - this is version: 5
+    - this is version: 6
     - this is the current version: [[MyHub on the ATmosphere]]
-    - here is the previous version: [[MyHub on the ATmosphere 4]]
+    - here is the previous version: [[MyHub on the ATmosphere 5 - 2026-12-06]]

@@ -7,9 +7,7 @@ modification date: 236 August 2026 11:34:51
 
 **The Reading Queue Manager Obsidian plugin is a first step towards creating an entirely local-first content pipeline to feed my Hub, *and* publishing it onto the Atmosphere. It's also the first time in 15 years I've gotten something useful from AI.**
 
-RQM was the first step of a journey I began with Loki, my personal knowledge management AI assistant, created as a result of [Peter Kaminiski](https://peterkaminski.ai/)'s generosity. If you'd like your own AI assistant that lives in your notes, learns as you work and helps you build whatever you need, you can [get started with Pete's approach for free](https://peterkaminski.ai/pkai-agent/), although I highly recommend becoming a [PKAI Insider](https://insiders.peterkaminski.ai/). 
-
-*(Notes: This is version 4 of this post - more details in the footer. As before, if your first reaction is to dogpile me for using AI to create code for personal use, please hold your nose and read to the end.)*
+*(Notes: This is version 5 of this post - more details in the footer.)*
 
 ## Context
 
@@ -24,7 +22,7 @@ The *tools* I use to move and develop knowledge through that pipeline, however, 
 
 As set out in [[MyHub on the ATmosphere]], I'm now rebuilding the entire content pipeline to be local-first: interesting resources are pulled into files managed locally on my PCs (they're synched, obviously), where they become part of my private library, which is where I write content to be published to the outside world via my Personal Data Server. 
 
-![[pipeline-plugins-rqm-2.png]]
+![[pipeline-plugins-rqm-5.png]]
 *Image adapted from [[MyHub on the ATmosphere]].*
 
 ## Why this plugin? 
@@ -62,31 +60,7 @@ Note that **ReadingQ Manager is not a panacea:** it doesn't solve the underlying
 But it's still an improvement: 
 
 * **reading queue content now appears everywhere relevant** throughout my notes, and I am more likely to find time to read it if I've saved time to discover it, when I need it. 
-* I can ask Loki to automatically organise a wiki around that content, and then use that as a knowledgebase - see [[Building a Karpathy LLMwiki inside my content pipeline]] 
-
-## On vibe coding
-
-**While Hub Manager is already being tested, I'll probably stumble at the final hurdles. But that's OK.** 
-
-ReadingQ Manager and Hub Manager are internal tools - if they're poor quality code, I'm the only one who'll suffer. But creating a lexicon to support MyHub, forking someone else's plugin to publish from Obsidian to my PDS, and redeveloping MyHub to publish that content are entirely different tasks, and the code will be public. So I'm not sure to get there.
-
-But even if I fail, I'll have learnt how to use Loki to improve my own productivity tools, rather than adopting and configuring someone else's. This "[malleable software" paradigm](https://www.inkandswitch.com/malleable-software/) promises to be quite revolutionary, and could lead to an extraordinary flourishing of creativity as the 99% of the population who can't code discover that they can nonetheless create new tools.
-
-So before you condemn me for using AI, remember:
-
-* **I'm not a developer**, so this could not exist otherwise. To be frank, I'm tired of describing systems I'll never see built because I can't raise the funds to pay developers to build them (I've been waiting for Create New Version, for example, [since early 2023](https://mathewlowry.medium.com/two-wiki-authors-and-a-blogger-walk-into-a-bar-7106c8376c6e))  
-* This is **personal code**: a few Markdown files in a directory inside an Obsidian vault on 2 PCs and a phone. I don't intend releasing this to the world and am not committing to maintain it, so it doesn't matter if the code isn't elegant 
-
-All that said, I'm still conflicted about using Claude and am [still thinking my way through this](https://mu.social/profile/mathewlowry.eurosky.social/post/3mutse4iesk2o). Technology isn't neutral: the way AI is being concentrated into a few massive companies is the very opposite of healthy; the entire product is based on theft; and the environmental costs are huge. On the other hand, the outpouring of creativity and productivity from letting everyone build software could be literally world-changing.
-
-> I can't *not* know something about this
-
-It's still too early to tell how these costs and benefits line up, but I do know that I can't *not* know something about this. The only way of really internalising what this technology means is to kick those tyres myself, so expect more news from my own personal coalface.
-
-I also know that if I do ever release something, it'll only ever be a proof of concept, designed to show people what the ideas in my head actually look like. If that leads to enough interest to raise funds, **those funds will go to actual developers to sort out the slop.**
-
-Having said all that, if you want to take a look at ReadingQ Manager or Hub Manager, hit me up and I'll pass them across. Just don't expect me to maintain or debug anything, and keep in mind that by the time you read this they'll probably have evolved.
-
+* I can ask Loki to automatically organise a wiki around that content, and then use that as a knowledgebase (see [[Building a Karpathy LLMwiki inside my content pipeline]]) and the *visualise* it (see [[Visualising my Karpathy wiki]]).
 
 ---
 
@@ -95,10 +69,9 @@ Having said all that, if you want to take a look at ReadingQ Manager or Hub Mana
 This is one of this wiki's pages managed with the **permanent versions pattern** described in  [Two wiki authors and a blogger walk into a bar…](https://mathewlowry.medium.com/two-wiki-authors-and-a-blogger-walk-into-a-bar-7106c8376c6e)  
 
 - changes in this version: (2026-10-04):
-	- moved content on Karpathy to [[Building a Karpathy LLMwiki inside my content pipeline]]
-	- moved content on Hub manager to [[Hub Manager]]
-	- restructured a little, image tweaks
+	- tweaked image
+	- moved last section into new file: [[On vibe coding MyHub onto the Atmosphere]]
 - version control
-    - this is version: 4
+    - this is version: 5
     - this is the current version: [[ReadingQ Manager]]
-    - here is the previous version: [[ReadingQ 3]]
+    - here is the previous version: [[ReadingQ Manager - 4 - 2026-12-06]]
