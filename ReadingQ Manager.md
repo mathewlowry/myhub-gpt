@@ -36,7 +36,7 @@ A few weeks ago I would never have been able to find that article - my Reading Q
 
 **But I saw Chris' article just after I set up my plugin, so I shared it to my Obsidian vault, not Raindrop.** 
 
-Here's what that looks like with v2 of the ReadingQ Manager:
+Here's what that looks like with [v2 of the ReadingQ Manager  plugin](https://github.com/mathewlowry/reading-queue-plugin):
 
 * I was using a mobile phone, where "Share to Obsidian" allows me to append the URL to the bottom of my vault's daily note. I designed my daily note using [Templater](https://community.obsidian.md/plugins/templater-obsidian), so Chris' URL appeared under the last heading ("*shared from apps*") 
 	* (note: if I had been using a browser, I've configured [Obsidian Web Clipper](https://obsidian.md/clipper) to do the same thing with a keystroke)
