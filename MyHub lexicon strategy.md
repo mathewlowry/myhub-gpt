@@ -19,7 +19,17 @@ version: 1
 
 **For a Hub to appear on the Atmosphere, it must be published using an ATprotocol Lexicon. But do I need a dedicated MyHub Lexicon, or can I build on what's already there?**
 
-_(Note: This is version 1 of this post, published to get the input of people who know 1000x more about ATprotocol lexicons than I do. Version control details in the footer. )_
+_(Note: This is version 2 of this post, published to get the input of people who know 1000x more about ATprotocol lexicons than I do. Version control details in the footer. )_
+
+Getting content published onto the Atmosphere means publishing it in certain formats known as lexicons - as [Lexicon Garden](https://lexicon.garden/) shows, there are plenty of them, as if you don't find the one you need you can create and share your own. 
+
+On the content pipeline, therefore, the lexicon(s) I need for this project are an integral part of the final step, when content reaches the user's PDS.
+
+![[pipeline-lexicons.png]]
+
+*Image adapted from [[MyHub on the ATmosphere]].*
+
+## Working principles
 
 Apart from supporting a relaunched Hub, I want the basic "reading/thinking/writing/publishing stack" I'm developing (see [[MyHub on the ATmosphere]]) to support many more sorts of site, This helps drives a few general principles:
 
@@ -109,8 +119,9 @@ So this is clearly unlikely to be the last version of this page. Once these ques
 
 This is one of this wiki's pages managed with the **permanent versions pattern** described in  [Two wiki authors and a blogger walk into a bar…](https://mathewlowry.medium.com/two-wiki-authors-and-a-blogger-walk-into-a-bar-7106c8376c6e)  
 
-- changes in this version: n/1 
+- changes in this version (2026-12-07): 
+	- added intro para and image
 - version control
-    - this is version: 1
+    - this is version: 2
     - this is the current version: [[MyHub lexicon strategy]]
-    - here is the previous version: n/a
+    - here is the previous version: [[MyHub lexicon strategy 1]]

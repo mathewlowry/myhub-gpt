@@ -15,7 +15,7 @@ version: 1
 ---
 # On vibe coding MyHub onto the Atmosphere
 
-**As I vibe code [[MyHub.ai on the ATmosphere]] I'll probably stumble at the final hurdles. But that's OK.** 
+**As I vibe code [[MyHub on the ATmosphere]] I'll probably stumble at the final hurdles. But that's OK.** 
 
 [[ReadingQ Manager]] was the first step of a journey I began with Loki, my personal knowledge management AI assistant, created as a result of [Peter Kaminiski](https://peterkaminski.ai/)'s generosity. If you'd like your own AI assistant that lives in your notes, learns as you work and helps you build whatever you need, you can [get started with Pete's approach for free](https://peterkaminski.ai/pkai-agent/), although I highly recommend becoming a [PKAI Insider](https://insiders.peterkaminski.ai/). 
 
