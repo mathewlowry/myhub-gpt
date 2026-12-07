@@ -44,8 +44,9 @@ Having said all that, if you want to take a look at ReadingQ Manager or Hub Mana
 
 This is one of this wiki's pages managed with the **permanent versions pattern** described in  [Two wiki authors and a blogger walk into a bar…](https://mathewlowry.medium.com/two-wiki-authors-and-a-blogger-walk-into-a-bar-7106c8376c6e)  
 
-- changes in this version: n/a 
+- changes in this version: 
+	- extraction of this content from v4 of [[ReadingQ Manager]] to its own, stand-alone page
 - version control
-    - this is version: 1, published 2026-12-06
+    - this is version: 2, published 2026-12-06
     - this is the current version: [[On vibe coding MyHub onto the Atmosphere]]
-    - here is the previous version: n/a
+    - here is the previous version: in [[ReadingQ Manager - 4 - 2026-12-06]]
